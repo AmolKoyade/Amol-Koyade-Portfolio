@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    color: #1f2937;
+    background-color: #f8fafc;
+}
+
+.container {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #ffffff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #93c5fd;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.location {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    margin-bottom: 24px;
+}
+
+.contact-links a {
+    display: inline-block;
+    color: #ffffff;
+    background-color: #2563eb;
+    text-decoration: none;
+    padding: 9px 20px;
+    margin: 5px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s, transform 0.15s;
+}
+
+.contact-links a:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+main {
+    padding: 45px 20px;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+h2 {
+    font-size: 1.55rem;
+    color: #0f172a;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+    margin-bottom: 22px;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 16px;
+}
+
+.metric-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #2563eb;
+    border-radius: 8px;
+    padding: 20px 16px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.metric-value {
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-bottom: 4px;
+}
+
+.metric-label {
+    font-size: 0.88rem;
+    color: #475569;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.skill-card, .project-card, .exp-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.project-header, .exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 6px;
+}
+
+.skill-card h3, .project-card h3, .exp-item h3 {
+    color: #1e3a8a;
+    font-size: 1.2rem;
+}
+
+.badge {
+    background-color: #dbeafe;
+    color: #1e40af;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+}
+
+.company {
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 12px;
+}
+
+.tech-stack {
+    margin-top: 14px;
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+.meta {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 9px 18px;
+    background-color: #0f172a;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #334155;
+}
+
+footer {
+    text-align: center;
+    padding: 26px 0;
+    background-color: #e2e8f0;
+    color: #475569;
+    font-size: 0.9rem;
+}
